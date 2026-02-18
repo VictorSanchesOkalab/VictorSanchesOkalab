@@ -29,7 +29,7 @@ Full-Stack Developer focused on scalable web applications
 
 ### 🗄️ Database & Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,docker,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongo,kubernetes,docker,git,github,vscode" />
 </p>
 
 ---
