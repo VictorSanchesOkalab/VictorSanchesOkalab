@@ -19,12 +19,12 @@ Full-Stack Developer focused on scalable web applications
 
 ### 🚀 Frontend
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind" />
+  <img src="https://skillicons.dev/icons?i=nextjs,vite,react,ts,js,tailwind" />
 </p>
 
 ### 🔥 Backend
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,prisma" />
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,prisma,java,spring" />
 </p>
 
 ### 🗄️ Database & Tools
